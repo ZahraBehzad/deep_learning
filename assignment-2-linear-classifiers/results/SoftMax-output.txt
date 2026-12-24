@@ -1,0 +1,43 @@
+Train data shape:  (49000, 3073)
+Train labels shape:  (49000,)
+Validation data shape:  (1000, 3073)
+Validation labels shape:  (1000,)
+Test data shape:  (1000, 3073)
+Test labels shape:  (1000,)
+dev data shape:  (500, 3073)
+dev labels shape:  (500,)
+
+loss: 1177.648894
+sanity check: 2.302585
+numerical: -1891.370311 analytic: -1891.370350, relative error: 1.018915e-08
+numerical: -903.571880 analytic: -903.571879, relative error: 3.600295e-10
+numerical: 32.160549 analytic: 32.160505, relative error: 6.723984e-07
+numerical: -491.192233 analytic: -491.192221, relative error: 1.264738e-08
+numerical: 1281.392107 analytic: 1281.392041, relative error: 2.587861e-08
+numerical: -1112.792824 analytic: -1112.792848, relative error: 1.079781e-08
+numerical: 168.673791 analytic: 168.673789, relative error: 3.850355e-09
+numerical: -567.509062 analytic: -567.509049, relative error: 1.186764e-08
+numerical: 603.556116 analytic: 603.556065, relative error: 4.247121e-08
+numerical: 1101.314143 analytic: 1101.314152, relative error: 4.012595e-09
+numerical: 1700.570567 analytic: 1700.570510, relative error: 1.679961e-08
+numerical: 1082.098792 analytic: 1082.098746, relative error: 2.124529e-08
+numerical: -145.656507 analytic: -145.656478, relative error: 1.017919e-07
+numerical: -205.781900 analytic: -205.781914, relative error: 3.438544e-08
+numerical: -254.723393 analytic: -254.723399, relative error: 1.134869e-08
+numerical: -934.253916 analytic: -934.253931, relative error: 7.969522e-09
+numerical: -651.294801 analytic: -651.294779, relative error: 1.700066e-08
+numerical: -1448.582917 analytic: -1448.582928, relative error: 3.834127e-09
+numerical: 278.797299 analytic: 278.797286, relative error: 2.390641e-08
+numerical: -538.513817 analytic: -538.513856, relative error: 3.589540e-08
+naive loss: 1.177649e+03 computed in 0.083769s
+vectorized loss: 2.355298e+00 computed in 0.004914s
+Loss difference: 1175.293597
+Gradient difference: 164082.802927
+lr 5.000000e-08    reg 3.000000e+05    train accuracy: 0.268020    val accuracy: 0.280000
+lr 5.000000e-08    reg 5.000000e+05    train accuracy: 0.253959    val accuracy: 0.264000
+lr 9.000000e-08    reg 3.000000e+05    train accuracy: 0.269143    val accuracy: 0.281000
+lr 9.000000e-08    reg 5.000000e+05    train accuracy: 0.253367    val accuracy: 0.277000
+lr 3.000000e-07    reg 3.000000e+05    train accuracy: 0.253878    val accuracy: 0.279000
+lr 3.000000e-07    reg 5.000000e+05    train accuracy: 0.235571    val accuracy: 0.243000
+best validation accuracy achieved during cross-validation: 0.281000
+softmax on raw pixels final test set accuracy: 0.282000

@@ -1,0 +1,68 @@
+Your scores:
+[[-0.81233741 -1.27654624 -0.70335995]
+ [-0.17129677 -1.18803311 -0.47310444]
+ [-0.51590475 -1.01354314 -0.8504215 ]
+ [-0.15419291 -0.48629638 -0.52901952]
+ [-0.00618733 -0.12435261 -0.15226949]]
+
+correct scores:
+[[-0.81233741 -1.27654624 -0.70335995]
+ [-0.17129677 -1.18803311 -0.47310444]
+ [-0.51590475 -1.01354314 -0.8504215 ]
+ [-0.15419291 -0.48629638 -0.52901952]
+ [-0.00618733 -0.12435261 -0.15226949]]
+
+Sum of differences between your scores and correct scores:
+3.6802720745909845e-08
+
+Difference between your loss and correct loss:
+1.7985612998927536e-13
+
+W1 max relative error: 3.561318e-09
+b1 max relative error: 2.738421e-09
+W2 max relative error: 3.440708e-09
+b2 max relative error: 4.447625e-11
+
+Final training loss:  0.017149607938732093
+
+Train data shape:  (49000, 3072)
+Train labels shape:  (49000,)
+Validation data shape:  (1000, 3072)
+Validation labels shape:  (1000,)
+Test data shape:  (1000, 3072)
+Test labels shape:  (1000,)
+
+iteration 0 / 1000:   loss 2.302954
+iteration 100 / 1000:   loss 2.302550
+iteration 200 / 1000:   loss 2.297648
+iteration 300 / 1000:   loss 2.259602
+iteration 400 / 1000:   loss 2.204170
+iteration 500 / 1000:   loss 2.118565
+iteration 600 / 1000:   loss 2.051535
+iteration 700 / 1000:   loss 1.988466
+iteration 800 / 1000:   loss 2.006591
+iteration 900 / 1000:   loss 1.951473
+Final validation accuracy:  0.287
+
+lr 1.000000e-03 reg 1.000000e-01 hid 200  train accuracy: 0.568449 val accuracy: 0.518000
+lr 1.000000e-03 reg 1.500000e-01 hid 50  train accuracy: 0.533306 val accuracy: 0.493000
+lr 1.000000e-03 reg 1.000000e-01 hid 50  train accuracy: 0.531490 val accuracy: 0.478000
+lr 1.000000e-03 reg 5.000000e-02 hid 150  train accuracy: 0.575653 val accuracy: 0.526000
+lr 1.000000e-03 reg 1.500000e-01 hid 50  train accuracy: 0.527224 val accuracy: 0.486000
+lr 1.000000e-03 reg 5.000000e-02 hid 50  train accuracy: 0.520898 val accuracy: 0.498000
+lr 1.000000e-03 reg 5.000000e-02 hid 80  train accuracy: 0.558776 val accuracy: 0.520000
+lr 1.000000e-03 reg 5.000000e-02 hid 120  train accuracy: 0.567959 val accuracy: 0.508000
+lr 1.000000e-03 reg 1.000000e-01 hid 200  train accuracy: 0.572449 val accuracy: 0.523000
+lr 1.000000e-03 reg 5.000000e-02 hid 200  train accuracy: 0.583286 val accuracy: 0.507000
+lr 1.000000e-03 reg 1.000000e-01 hid 80  train accuracy: 0.551367 val accuracy: 0.511000
+lr 1.000000e-03 reg 1.500000e-01 hid 120  train accuracy: 0.557735 val accuracy: 0.494000
+lr 1.000000e-03 reg 1.500000e-01 hid 120  train accuracy: 0.560082 val accuracy: 0.515000
+lr 1.000000e-03 reg 1.500000e-01 hid 50  train accuracy: 0.536551 val accuracy: 0.504000
+lr 1.000000e-03 reg 1.500000e-01 hid 180  train accuracy: 0.571796 val accuracy: 0.516000
+lr 1.000000e-03 reg 5.000000e-02 hid 180  train accuracy: 0.563224 val accuracy: 0.513000
+lr 1.000000e-03 reg 1.500000e-01 hid 120  train accuracy: 0.551449 val accuracy: 0.517000
+lr 1.000000e-03 reg 1.500000e-01 hid 180  train accuracy: 0.561939 val accuracy: 0.510000
+lr 1.000000e-03 reg 1.500000e-01 hid 180  train accuracy: 0.562367 val accuracy: 0.522000
+lr 1.000000e-03 reg 5.000000e-02 hid 120  train accuracy: 0.569857 val accuracy: 0.519000
+best validation accuracy achieved: 0.526000
+Test accuracy:  0.523

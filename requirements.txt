@@ -1,0 +1,11 @@
+numpy
+matplotlib
+future
+six
+imageio
+tensorflow
+torch
+torchvision
+opencv-python
+pandas
+Pillow

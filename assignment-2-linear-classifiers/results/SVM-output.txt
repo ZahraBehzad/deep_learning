@@ -1,0 +1,74 @@
+Training data shape:  (50000, 32, 32, 3)
+Training labels shape:  (50000,)
+Test data shape:  (10000, 32, 32, 3)
+Test labels shape:  (10000,)
+
+Train data shape:  (49000, 32, 32, 3)
+Train labels shape:  (49000,)
+Validation data shape:  (1000, 32, 32, 3)
+Validation labels shape:  (1000,)
+Test data shape:  (1000, 32, 32, 3)
+Test labels shape:  (1000,)
+
+Training data shape:  (49000, 3072)
+Validation data shape:  (1000, 3072)
+Test data shape:  (1000, 3072)
+dev data shape:  (500, 3072)
+
+Some mean-image elements [130.64189796 135.98173469 132.47391837 130.05569388 135.34804082
+ 131.75402041 130.96055102 136.14328571 132.47636735 131.48467347]
+(49000, 3073) (1000, 3073) (1000, 3073) (500, 3073)
+loss: 9.049942 
+numerical: -9.814598 analytic: -9.814598, relative error: 2.069246e-11
+numerical: -1.561635 analytic: -1.561635, relative error: 5.521741e-11
+numerical: -24.539381 analytic: -24.539381, relative error: 5.353672e-12
+numerical: -8.504806 analytic: -8.504806, relative error: 4.754134e-11
+numerical: -29.414816 analytic: -29.414816, relative error: 2.494404e-11
+numerical: -20.607098 analytic: -20.607098, relative error: 6.835498e-12
+numerical: 12.119767 analytic: 12.119767, relative error: 2.299078e-11
+numerical: 18.801845 analytic: 18.801845, relative error: 2.697436e-12
+numerical: 5.581160 analytic: 5.581160, relative error: 8.092600e-12
+numerical: -5.000905 analytic: -5.000905, relative error: 8.266317e-11
+
+numerical: 7.980714 analytic: 7.980714, relative error: 8.940029e-12
+numerical: -4.760925 analytic: -4.760925, relative error: 4.040669e-11
+numerical: 6.922170 analytic: 6.922170, relative error: 3.822108e-11
+numerical: 25.552169 analytic: 25.552169, relative error: 6.271085e-12
+numerical: 5.723275 analytic: 5.723275, relative error: 1.387450e-11
+numerical: -6.868447 analytic: -6.868447, relative error: 8.800774e-12
+numerical: 6.873664 analytic: 6.873664, relative error: 2.193756e-11
+numerical: 7.278170 analytic: 7.278170, relative error: 4.252631e-11
+numerical: -2.539079 analytic: -2.539079, relative error: 9.905731e-11
+numerical: 6.350984 analytic: 6.350984, relative error: 7.636032e-11
+Naive loss: 9.049942e+00 computed in 0.535773s
+Vectorized loss: 9.049942e+00 computed in 0.010395s
+Loss difference: 0.000000
+Naive loss and gradient: computed in 0.419949s
+Vectorized loss and gradient: computed in 0.007481s
+Gradient difference: 0.000000
+iteration 0 / 1500: loss 786.846681
+iteration 100 / 1500: loss 285.996705
+iteration 200 / 1500: loss 107.453071
+iteration 300 / 1500: loss 42.410288
+iteration 400 / 1500: loss 18.870078
+iteration 500 / 1500: loss 10.846189
+iteration 600 / 1500: loss 6.879888
+iteration 700 / 1500: loss 5.454708
+iteration 800 / 1500: loss 5.817048
+iteration 900 / 1500: loss 4.966122
+iteration 1000 / 1500: loss 5.400658
+iteration 1100 / 1500: loss 5.075461
+iteration 1200 / 1500: loss 4.708404
+iteration 1300 / 1500: loss 5.219075
+iteration 1400 / 1500: loss 5.540480
+That took 13.824348 seconds
+training accuracy: 0.376061
+validation accuracy: 0.393000
+lr 5.000000e-08   reg 3.000000e+05,    train accuracy: 0.307347     val accuracy: 0.330000
+lr 5.000000e-08   reg 5.000000e+05,    train accuracy: 0.300592     val accuracy: 0.311000
+lr 9.000000e-08   reg 3.000000e+05,    train accuracy: 0.308592     val accuracy: 0.328000
+lr 9.000000e-08   reg 5.000000e+05,    train accuracy: 0.292918     val accuracy: 0.301000
+lr 3.000000e-07   reg 3.000000e+05,    train accuracy: 0.305571     val accuracy: 0.316000
+lr 3.000000e-07   reg 5.000000e+05,    train accuracy: 0.268796     val accuracy: 0.300000
+best validation accuracy achieved during cross-validation: 0.330000
+linear SVM on raw pixels - final test set accuracy: 0.321000

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+cifar-10-batches-py/
+*.pt
+.idea/
+.DS_Store

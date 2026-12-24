@@ -1,0 +1,362 @@
+('X_train: ', (49000, 3, 32, 32))
+('y_train: ', (49000,))
+('X_val: ', (1000, 3, 32, 32))
+('y_val: ', (1000,))
+('X_test: ', (1000, 3, 32, 32))
+('y_test: ', (1000,))
+Testing affine_forward function:
+difference:  9.769849468192957e-10
+Testing affine_backward function:
+dx error:  5.399100368651805e-11
+dw error:  9.904211865398145e-11
+db error:  2.4122867568119087e-11
+Testing relu_forward function:
+difference:  4.999999798022158e-08
+Testing relu_backward function:
+dx error:  3.2756349136310288e-12
+Testing affine_relu_forward and affine_relu_backward:
+dx error:  2.299579177309368e-11
+dw error:  8.162011105764925e-11
+db error:  7.826724021458994e-12
+Testing svm_loss:
+loss:  8.999602749096233
+dx error:  1.4021566006651672e-09
+
+Testing softmax_loss:
+loss:  2.302545844500738
+dx error:  9.384673161989355e-09
+
+Testing initialization ...
+Testing test-time forward pass ...
+Testing training loss (no regularization)
+
+Running numeric gradient check with reg =  0.0
+W1 relative error: 1.83e-08
+W2 relative error: 3.12e-10
+b1 relative error: 9.83e-09
+b2 relative error: 4.33e-10
+Running numeric gradient check with reg =  0.7
+W1 relative error: 2.53e-07
+W2 relative error: 7.98e-08
+b1 relative error: 1.35e-08
+b2 relative error: 7.76e-10
+
+(Iteration 1 / 4900) loss: 2.304060
+(Epoch 0 / 10) train acc: 0.116000; val_acc: 0.094000
+(Iteration 101 / 4900) loss: 1.829613
+(Iteration 201 / 4900) loss: 1.857390
+(Iteration 301 / 4900) loss: 1.744448
+(Iteration 401 / 4900) loss: 1.420187
+(Epoch 1 / 10) train acc: 0.407000; val_acc: 0.422000
+(Iteration 501 / 4900) loss: 1.542427
+(Iteration 601 / 4900) loss: 1.649871
+(Iteration 701 / 4900) loss: 1.695672
+(Iteration 801 / 4900) loss: 1.659121
+(Iteration 901 / 4900) loss: 1.428991
+(Epoch 2 / 10) train acc: 0.498000; val_acc: 0.475000
+(Iteration 1001 / 4900) loss: 1.376289
+(Iteration 1101 / 4900) loss: 1.275565
+(Iteration 1201 / 4900) loss: 1.584220
+(Iteration 1301 / 4900) loss: 1.392124
+(Iteration 1401 / 4900) loss: 1.173616
+(Epoch 3 / 10) train acc: 0.503000; val_acc: 0.488000
+(Iteration 1501 / 4900) loss: 1.334806
+(Iteration 1601 / 4900) loss: 1.266435
+(Iteration 1701 / 4900) loss: 1.270974
+(Iteration 1801 / 4900) loss: 1.375694
+(Iteration 1901 / 4900) loss: 1.306264
+(Epoch 4 / 10) train acc: 0.554000; val_acc: 0.504000
+(Iteration 2001 / 4900) loss: 1.331799
+(Iteration 2101 / 4900) loss: 1.324633
+(Iteration 2201 / 4900) loss: 1.310493
+(Iteration 2301 / 4900) loss: 1.268084
+(Iteration 2401 / 4900) loss: 1.311096
+(Epoch 5 / 10) train acc: 0.553000; val_acc: 0.510000
+(Iteration 2501 / 4900) loss: 1.361757
+(Iteration 2601 / 4900) loss: 1.221786
+(Iteration 2701 / 4900) loss: 1.058463
+(Iteration 2801 / 4900) loss: 1.223126
+(Iteration 2901 / 4900) loss: 1.248591
+(Epoch 6 / 10) train acc: 0.563000; val_acc: 0.518000
+(Iteration 3001 / 4900) loss: 1.230829
+(Iteration 3101 / 4900) loss: 1.320762
+(Iteration 3201 / 4900) loss: 1.227759
+(Iteration 3301 / 4900) loss: 1.284588
+(Iteration 3401 / 4900) loss: 1.330825
+(Epoch 7 / 10) train acc: 0.565000; val_acc: 0.524000
+(Iteration 3501 / 4900) loss: 1.237669
+(Iteration 3601 / 4900) loss: 1.062200
+(Iteration 3701 / 4900) loss: 1.150153
+(Iteration 3801 / 4900) loss: 1.076288
+(Iteration 3901 / 4900) loss: 1.087968
+(Epoch 8 / 10) train acc: 0.600000; val_acc: 0.511000
+(Iteration 4001 / 4900) loss: 1.211316
+(Iteration 4101 / 4900) loss: 1.297307
+(Iteration 4201 / 4900) loss: 1.178958
+(Iteration 4301 / 4900) loss: 1.064057
+(Iteration 4401 / 4900) loss: 1.318329
+(Epoch 9 / 10) train acc: 0.607000; val_acc: 0.536000
+(Iteration 4501 / 4900) loss: 0.977584
+(Iteration 4601 / 4900) loss: 1.351527
+(Iteration 4701 / 4900) loss: 1.018171
+(Iteration 4801 / 4900) loss: 1.078572
+(Epoch 10 / 10) train acc: 0.600000; val_acc: 0.532000
+test acc: 0.523000
+
+
+Running check with reg =  0
+Initial loss:  2.3004790897684924
+W1 relative error: 1.48e-07
+W2 relative error: 2.21e-05
+W3 relative error: 3.53e-07
+b1 relative error: 5.38e-09
+b2 relative error: 2.09e-09
+b3 relative error: 5.80e-11
+Running check with reg =  3.14
+Initial loss:  7.052114776533016
+W1 relative error: 3.90e-09
+W2 relative error: 6.87e-08
+W3 relative error: 2.13e-08
+b1 relative error: 1.48e-08
+b2 relative error: 1.72e-09
+b3 relative error: 1.57e-10
+
+(Iteration 1 / 40) loss: 2.363364
+(Epoch 0 / 20) train acc: 0.020000; val_acc: 0.105000
+(Epoch 1 / 20) train acc: 0.020000; val_acc: 0.106000
+(Epoch 2 / 20) train acc: 0.020000; val_acc: 0.110000
+(Epoch 3 / 20) train acc: 0.020000; val_acc: 0.110000
+(Epoch 4 / 20) train acc: 0.040000; val_acc: 0.109000
+(Epoch 5 / 20) train acc: 0.040000; val_acc: 0.111000
+(Iteration 11 / 40) loss: 2.270022
+(Epoch 6 / 20) train acc: 0.040000; val_acc: 0.111000
+(Epoch 7 / 20) train acc: 0.060000; val_acc: 0.112000
+(Epoch 8 / 20) train acc: 0.060000; val_acc: 0.111000
+(Epoch 9 / 20) train acc: 0.040000; val_acc: 0.110000
+(Epoch 10 / 20) train acc: 0.040000; val_acc: 0.109000
+(Iteration 21 / 40) loss: 2.309562
+(Epoch 11 / 20) train acc: 0.060000; val_acc: 0.110000
+(Epoch 12 / 20) train acc: 0.060000; val_acc: 0.110000
+(Epoch 13 / 20) train acc: 0.060000; val_acc: 0.110000
+(Epoch 14 / 20) train acc: 0.060000; val_acc: 0.110000
+(Epoch 15 / 20) train acc: 0.060000; val_acc: 0.113000
+(Iteration 31 / 40) loss: 2.285026
+(Epoch 16 / 20) train acc: 0.060000; val_acc: 0.117000
+(Epoch 17 / 20) train acc: 0.080000; val_acc: 0.113000
+(Epoch 18 / 20) train acc: 0.080000; val_acc: 0.118000
+(Epoch 19 / 20) train acc: 0.100000; val_acc: 0.118000
+(Epoch 20 / 20) train acc: 0.100000; val_acc: 0.120000
+
+(Iteration 1 / 40) loss: 2.302585
+(Epoch 0 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 1 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 2 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 3 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 4 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 5 / 20) train acc: 0.160000; val_acc: 0.079000
+(Iteration 11 / 40) loss: 2.301962
+(Epoch 6 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 7 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 8 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 9 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 10 / 20) train acc: 0.160000; val_acc: 0.079000
+(Iteration 21 / 40) loss: 2.301859
+(Epoch 11 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 12 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 13 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 14 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 15 / 20) train acc: 0.160000; val_acc: 0.079000
+(Iteration 31 / 40) loss: 2.301798
+(Epoch 16 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 17 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 18 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 19 / 20) train acc: 0.160000; val_acc: 0.079000
+(Epoch 20 / 20) train acc: 0.160000; val_acc: 0.079000
+
+next_w error:  8.882347033505819e-09
+velocity error:  4.269287743278663e-09
+
+running with  sgd
+(Iteration 1 / 200) loss: 2.559978
+(Epoch 0 / 5) train acc: 0.103000; val_acc: 0.108000
+(Iteration 11 / 200) loss: 2.291086
+(Iteration 21 / 200) loss: 2.153591
+(Iteration 31 / 200) loss: 2.082693
+(Epoch 1 / 5) train acc: 0.277000; val_acc: 0.242000
+(Iteration 41 / 200) loss: 2.004171
+(Iteration 51 / 200) loss: 2.010409
+(Iteration 61 / 200) loss: 2.024528
+(Iteration 71 / 200) loss: 2.024628
+(Epoch 2 / 5) train acc: 0.350000; val_acc: 0.308000
+(Iteration 81 / 200) loss: 1.804535
+(Iteration 91 / 200) loss: 1.917276
+(Iteration 101 / 200) loss: 1.923032
+(Iteration 111 / 200) loss: 1.707938
+(Epoch 3 / 5) train acc: 0.401000; val_acc: 0.321000
+(Iteration 121 / 200) loss: 1.704839
+(Iteration 131 / 200) loss: 1.766842
+(Iteration 141 / 200) loss: 1.788663
+(Iteration 151 / 200) loss: 1.828742
+(Epoch 4 / 5) train acc: 0.420000; val_acc: 0.320000
+(Iteration 161 / 200) loss: 1.628797
+(Iteration 171 / 200) loss: 1.902930
+(Iteration 181 / 200) loss: 1.542250
+(Iteration 191 / 200) loss: 1.711583
+(Epoch 5 / 5) train acc: 0.439000; val_acc: 0.322000
+
+running with  sgd_momentum
+(Iteration 1 / 200) loss: 3.153778
+(Epoch 0 / 5) train acc: 0.105000; val_acc: 0.093000
+(Iteration 11 / 200) loss: 2.145874
+(Iteration 21 / 200) loss: 2.032562
+(Iteration 31 / 200) loss: 1.985848
+(Epoch 1 / 5) train acc: 0.311000; val_acc: 0.281000
+(Iteration 41 / 200) loss: 1.882354
+(Iteration 51 / 200) loss: 1.855372
+(Iteration 61 / 200) loss: 1.649133
+(Iteration 71 / 200) loss: 1.806432
+(Epoch 2 / 5) train acc: 0.415000; val_acc: 0.324000
+(Iteration 81 / 200) loss: 1.907840
+(Iteration 91 / 200) loss: 1.510681
+(Iteration 101 / 200) loss: 1.546872
+(Iteration 111 / 200) loss: 1.512047
+(Epoch 3 / 5) train acc: 0.434000; val_acc: 0.321000
+(Iteration 121 / 200) loss: 1.677301
+(Iteration 131 / 200) loss: 1.504686
+(Iteration 141 / 200) loss: 1.633253
+(Iteration 151 / 200) loss: 1.745081
+(Epoch 4 / 5) train acc: 0.460000; val_acc: 0.353000
+(Iteration 161 / 200) loss: 1.485410
+(Iteration 171 / 200) loss: 1.610417
+(Iteration 181 / 200) loss: 1.528331
+(Iteration 191 / 200) loss: 1.449158
+(Epoch 5 / 5) train acc: 0.507000; val_acc: 0.384000
+
+
+next_w error:  9.524687511038133e-08
+cache error:  2.6477955807156126e-09
+
+next_w error:  1.1395691798535431e-07
+v error:  4.208314038113071e-09
+m error:  4.214963193114416e-09
+
+running with  adam
+(Iteration 1 / 200) loss: 3.476928
+(Epoch 0 / 5) train acc: 0.126000; val_acc: 0.110000
+(Iteration 11 / 200) loss: 2.027712
+(Iteration 21 / 200) loss: 2.183358
+(Iteration 31 / 200) loss: 1.744257
+(Epoch 1 / 5) train acc: 0.363000; val_acc: 0.330000
+(Iteration 41 / 200) loss: 1.707951
+(Iteration 51 / 200) loss: 1.703835
+(Iteration 61 / 200) loss: 2.094758
+(Iteration 71 / 200) loss: 1.505558
+(Epoch 2 / 5) train acc: 0.419000; val_acc: 0.362000
+(Iteration 81 / 200) loss: 1.594431
+(Iteration 91 / 200) loss: 1.511452
+(Iteration 101 / 200) loss: 1.389230
+(Iteration 111 / 200) loss: 1.465176
+(Epoch 3 / 5) train acc: 0.506000; val_acc: 0.379000
+(Iteration 121 / 200) loss: 1.226219
+(Iteration 131 / 200) loss: 1.475588
+(Iteration 141 / 200) loss: 1.397937
+(Iteration 151 / 200) loss: 1.279100
+(Epoch 4 / 5) train acc: 0.543000; val_acc: 0.356000
+(Iteration 161 / 200) loss: 1.370918
+(Iteration 171 / 200) loss: 1.291703
+(Iteration 181 / 200) loss: 1.156816
+(Iteration 191 / 200) loss: 1.186155
+(Epoch 5 / 5) train acc: 0.606000; val_acc: 0.381000
+
+running with  rmsprop
+(Iteration 1 / 200) loss: 2.589166
+(Epoch 0 / 5) train acc: 0.119000; val_acc: 0.146000
+(Iteration 11 / 200) loss: 2.032921
+(Iteration 21 / 200) loss: 1.897278
+(Iteration 31 / 200) loss: 1.770793
+(Epoch 1 / 5) train acc: 0.381000; val_acc: 0.320000
+(Iteration 41 / 200) loss: 1.895732
+(Iteration 51 / 200) loss: 1.681091
+(Iteration 61 / 200) loss: 1.486923
+(Iteration 71 / 200) loss: 1.628511
+(Epoch 2 / 5) train acc: 0.423000; val_acc: 0.341000
+(Iteration 81 / 200) loss: 1.506182
+(Iteration 91 / 200) loss: 1.600674
+(Iteration 101 / 200) loss: 1.478501
+(Iteration 111 / 200) loss: 1.577709
+(Epoch 3 / 5) train acc: 0.487000; val_acc: 0.355000
+(Iteration 121 / 200) loss: 1.495931
+(Iteration 131 / 200) loss: 1.525799
+(Iteration 141 / 200) loss: 1.552580
+(Iteration 151 / 200) loss: 1.654283
+(Epoch 4 / 5) train acc: 0.524000; val_acc: 0.362000
+(Iteration 161 / 200) loss: 1.589372
+(Iteration 171 / 200) loss: 1.413528
+(Iteration 181 / 200) loss: 1.500273
+(Iteration 191 / 200) loss: 1.365943
+(Epoch 5 / 5) train acc: 0.532000; val_acc: 0.374000
+
+(Iteration 1 / 14700) loss: 10.267825
+(Epoch 0 / 30) train acc: 0.110000; val_acc: 0.098000
+(Epoch 1 / 30) train acc: 0.385000; val_acc: 0.387000
+(Iteration 501 / 14700) loss: 2.174181
+(Epoch 2 / 30) train acc: 0.403000; val_acc: 0.418000
+(Iteration 1001 / 14700) loss: 1.879540
+(Epoch 3 / 30) train acc: 0.407000; val_acc: 0.432000
+(Iteration 1501 / 14700) loss: 1.804519
+(Epoch 4 / 30) train acc: 0.434000; val_acc: 0.432000
+(Iteration 2001 / 14700) loss: 1.816211
+(Epoch 5 / 30) train acc: 0.478000; val_acc: 0.474000
+(Iteration 2501 / 14700) loss: 1.686394
+(Epoch 6 / 30) train acc: 0.474000; val_acc: 0.474000
+(Iteration 3001 / 14700) loss: 1.729344
+(Epoch 7 / 30) train acc: 0.532000; val_acc: 0.484000
+(Iteration 3501 / 14700) loss: 1.693359
+(Epoch 8 / 30) train acc: 0.551000; val_acc: 0.500000
+(Iteration 4001 / 14700) loss: 1.731684
+(Epoch 9 / 30) train acc: 0.515000; val_acc: 0.488000
+(Iteration 4501 / 14700) loss: 1.646761
+(Epoch 10 / 30) train acc: 0.536000; val_acc: 0.494000
+(Iteration 5001 / 14700) loss: 1.403422
+(Epoch 11 / 30) train acc: 0.551000; val_acc: 0.512000
+(Iteration 5501 / 14700) loss: 1.664121
+(Epoch 12 / 30) train acc: 0.541000; val_acc: 0.508000
+(Iteration 6001 / 14700) loss: 1.474289
+(Epoch 13 / 30) train acc: 0.569000; val_acc: 0.507000
+(Iteration 6501 / 14700) loss: 1.666033
+(Epoch 14 / 30) train acc: 0.579000; val_acc: 0.532000
+(Iteration 7001 / 14700) loss: 1.399727
+(Epoch 15 / 30) train acc: 0.558000; val_acc: 0.529000
+(Iteration 7501 / 14700) loss: 1.479042
+(Epoch 16 / 30) train acc: 0.579000; val_acc: 0.530000
+(Iteration 8001 / 14700) loss: 1.562956
+(Epoch 17 / 30) train acc: 0.596000; val_acc: 0.542000
+(Iteration 8501 / 14700) loss: 1.401729
+(Epoch 18 / 30) train acc: 0.593000; val_acc: 0.545000
+(Iteration 9001 / 14700) loss: 1.416539
+(Epoch 19 / 30) train acc: 0.609000; val_acc: 0.557000
+(Iteration 9501 / 14700) loss: 1.303422
+(Epoch 20 / 30) train acc: 0.610000; val_acc: 0.551000
+(Iteration 10001 / 14700) loss: 1.489765
+(Epoch 21 / 30) train acc: 0.623000; val_acc: 0.551000
+(Iteration 10501 / 14700) loss: 1.375620
+(Epoch 22 / 30) train acc: 0.625000; val_acc: 0.551000
+(Iteration 11001 / 14700) loss: 1.429698
+(Epoch 23 / 30) train acc: 0.623000; val_acc: 0.569000
+(Iteration 11501 / 14700) loss: 1.409115
+(Epoch 24 / 30) train acc: 0.657000; val_acc: 0.559000
+(Iteration 12001 / 14700) loss: 1.235072
+(Epoch 25 / 30) train acc: 0.663000; val_acc: 0.561000
+(Iteration 12501 / 14700) loss: 1.376088
+(Epoch 26 / 30) train acc: 0.655000; val_acc: 0.564000
+(Iteration 13001 / 14700) loss: 1.307028
+(Epoch 27 / 30) train acc: 0.649000; val_acc: 0.568000
+(Iteration 13501 / 14700) loss: 1.241980
+(Epoch 28 / 30) train acc: 0.691000; val_acc: 0.571000
+(Iteration 14001 / 14700) loss: 1.312283
+(Epoch 29 / 30) train acc: 0.695000; val_acc: 0.560000
+(Iteration 14501 / 14700) loss: 1.226022
+(Epoch 30 / 30) train acc: 0.705000; val_acc: 0.581000
+test acc: 0.576000
+Validation set accuracy:  0.581
+Test set accuracy:  0.576

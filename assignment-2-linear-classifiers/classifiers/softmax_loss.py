@@ -1,0 +1,116 @@
+#FILE NAME: softmax_loss.py
+
+import numpy as np
+from random import shuffle
+
+def softmax_loss_naive(W, X, Y, reg):
+  """
+  Softmax loss function, naive implementation (with loops)
+
+  Inputs have dimension D, there are C classes, and we operate on minibatches
+  of N examples.
+
+  Inputs:
+  - W: A numpy array of shape (D, C) containing weights.
+  - X: A numpy array of shape (N, D) containing a minibatch of data.
+  - y: A numpy array of shape (N,) containing training labels; y[i] = c means
+    that X[i] has label c, where 0 <= c < C.
+  - reg: (float) regularization strength
+
+  Returns a tuple of:
+  - loss as single float
+  - gradient with respect to weights W; an array of same shape as W
+  """
+  # Initialize the loss and gradient to zero.
+  loss = 0.0
+  dW = np.zeros_like(W)
+  num_train = X.shape[0]
+  num_classes = W.shape[1]
+
+  #############################################################################
+  # TODO: Compute the softmax loss and its gradient using explicit loops.     #
+  # Store the loss in loss and the gradient in dW. If you are not careful     #
+  # here, it is easy to run into numeric instability. Don't forget the        #
+  # regularization!                                                           #
+  #############################################################################
+  for i in range(num_train):
+      unorm_log_probs = X[i].dot(W)
+      unorm_log_probs -= np.max(unorm_log_probs)
+
+      probs = np.exp(unorm_log_probs)
+      probs /= np.sum(probs)
+
+      loss += -np.log(probs[Y[i]])
+
+      probs_copy = probs.copy()
+      probs_copy[Y[i]] -= 1
+      dW += np.outer(X[i], probs_copy)
+
+
+
+
+    # compute unnormlaized log probs
+    # unorm_log_probs = ??
+
+    # for numerical stability in softmax loss add the following line to your code
+    # unorm_log_probs -= np.max(unorm_log_probs)
+
+    # get class probabilities
+    # compute loss and add it to the loss so far
+    # compute gradient and add it to the gradients so far
+
+  # average out grad and loss
+  # add regularization loss to total loss and regularization gradienet to dW
+  #############################################################################
+  #                          END OF YOUR CODE                                 #
+  #############################################################################
+
+  return loss, dW
+
+
+def softmax_loss_vectorized(W, X, Y, reg):
+  """
+  Softmax loss function, vectorized version.
+
+  Inputs and outputs are the same as softmax_loss_naive.
+  """
+  # Initialize the loss and gradient to zero.
+  loss = 0.0
+  dW = np.zeros_like(W)
+  num_train = X.shape[0]
+  num_classes = W.shape[1]
+
+  #############################################################################
+  # TODO: Compute the softmax loss and its gradient using no explicit loops.  #
+  # Store the loss in loss and the gradient in dW. If you are not careful     #
+  # here, it is easy to run into numeric instability. Don't forget the        #
+  # regularization!                                                           #
+  #############################################################################
+  unorm_log_probs = X.dot(W)
+  unorm_log_probs -= np.max(unorm_log_probs, axis=1, keepdims=True)
+
+  probs = np.exp(unorm_log_probs)
+  probs /= np.sum(probs, axis=1, keepdims=True)
+
+  loss = -np.sum(np.log(probs[np.arange(num_train), Y]))
+  loss = loss / num_train + reg * np.sum(W * W)
+
+  probs_copy = probs.copy()
+  probs_copy[np.arange(num_train), Y] -= 1
+  dW = X.T.dot(probs_copy) / num_train + 2 * reg * W
+
+  # compute unnormlaized log probs
+  # unorm_log_probs = ??
+  # unorm_log_probs -= np.max(unorm_log_probs)
+
+  # compute class probabilities
+
+  # compute data and reg loss
+
+  # compute gradient dW
+  #############################################################################
+  #                          END OF YOUR CODE                                 #
+  #############################################################################
+
+  return loss, dW
+
