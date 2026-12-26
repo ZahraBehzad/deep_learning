@@ -24,7 +24,3 @@ Segmentation of the fetal head in 2D ultrasound images with a U-Net written in P
 
 ## Run
 The notebook was written for Google Colab with a GPU. Put `training_set.zip` and `test_set.zip` in `MyDrive/deepLearning_project/` on Google Drive, then run the cells in order.
-
-## Known issues
-- The model ends with a Sigmoid layer but is trained with `BCEWithLogitsLoss`, which applies a sigmoid again.
-- The report gives 10 epochs in one section; the notebook trains for 200.
