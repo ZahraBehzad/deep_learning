@@ -30,4 +30,4 @@ Datasets are not included in this repository.
 
 ## Acknowledgements
 
-The assignment structure and starter code appear to be based on the Stanford [CS231n](https://cs231n.stanford.edu/) course materials.
+The assignment is based on the Stanford [CS231n](https://cs231n.stanford.edu/) course materials.
